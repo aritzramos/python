@@ -8,13 +8,20 @@ class animal():
         print(self.nombre)
     
     def __str__(self):
-       return self.nombre
-        
-              
-animal1 = animal("Perro")
-animal2 = animal("Gato")
+        return "Nombre: " + self.nombre
+class perro(animal):
+    
+    def __init__(self):
+        super().__init__("Perro")
+            
+class gato(animal):
+    def __init__(self):
+        self.nombre = "Gato"
 
-animal1.mostrarNombre()
-animal2.mostrarNombre()
-print(animal1)
-print(animal2)
+animal1 = perro()
+animal2 = gato()
+animal3 = animal("Cerdo")
+
+#animal1.mostrarNombre()
+#animal2.mostrarNombre()
+#animal3.mostrarNombre()
